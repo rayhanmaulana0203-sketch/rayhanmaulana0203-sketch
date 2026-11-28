@@ -5,9 +5,9 @@
 
 - 🌱 I’m currently learning **Modern JavaScript Frameworks, Backend Development & Database Optimization**
 
-- 👯 I’m looking to collaborate on **Open Source Web Projects & Campus Digital Solutions**
+- 👯 I’m looking to collaborate on **Open Source Projects & Frontend/Backend Development**
 
-- 🤝 I’m looking for help with **Scalable Backend Architecture, REST APIs & Cloud Deployment**
+- 🤝 I’m looking for help with **Code Review, Best Practices & Software Architecture**
 
 - 👨‍💻 All of my projects are available at [https://muhamadrayhanmaulana.netlify.app/](https://muhamadrayhanmaulana.netlify.app/)
 
